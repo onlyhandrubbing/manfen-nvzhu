@@ -17,8 +17,9 @@
         "stock": 1,
         "price": 450,
         "offShelf": false,
-        "checkedAt": "2026-11-14T08:00:00Z",
-        "ok": true
+        "checkedAt": "2026-12-18T09:47:00.187Z",
+        "ok": false,
+        "error": "讀不到庫存，頁面格式可能改了 (HTTP 200)"
       },
       "images": [
         "p-bearshell-1.jpg"
@@ -51,8 +52,9 @@
         "stock": 1,
         "price": 450,
         "offShelf": false,
-        "checkedAt": "2026-11-14T08:00:00Z",
-        "ok": true
+        "checkedAt": "2026-12-18T09:47:01.026Z",
+        "ok": false,
+        "error": "讀不到庫存，頁面格式可能改了 (HTTP 200)"
       },
       "images": [
         "p-bearring-1.jpg"
@@ -85,8 +87,9 @@
         "stock": 1,
         "price": 390,
         "offShelf": false,
-        "checkedAt": "2026-11-14T08:00:00Z",
-        "ok": true
+        "checkedAt": "2026-12-18T09:47:01.854Z",
+        "ok": false,
+        "error": "讀不到庫存，頁面格式可能改了 (HTTP 200)"
       },
       "images": [
         "p-bunny-1.jpg"
@@ -122,8 +125,9 @@
         "stock": 1,
         "price": 390,
         "offShelf": false,
-        "checkedAt": "2026-11-13T08:00:00Z",
-        "ok": true
+        "checkedAt": "2026-12-18T09:47:02.680Z",
+        "ok": false,
+        "error": "讀不到庫存，頁面格式可能改了 (HTTP 200)"
       },
       "fit": {
         "shape": "pearl",
@@ -156,8 +160,9 @@
         "stock": 1,
         "price": 450,
         "offShelf": false,
-        "checkedAt": "2026-11-13T08:00:00Z",
-        "ok": true
+        "checkedAt": "2026-12-18T09:47:02.903Z",
+        "ok": false,
+        "error": "讀不到庫存，頁面格式可能改了 (HTTP 200)"
       },
       "fit": {
         "shape": "geo",
@@ -190,8 +195,9 @@
         "stock": 1,
         "price": 690,
         "offShelf": false,
-        "checkedAt": "2026-11-12T04:30:00Z",
-        "ok": true
+        "checkedAt": "2026-12-18T09:47:03.132Z",
+        "ok": false,
+        "error": "讀不到庫存，頁面格式可能改了 (HTTP 200)"
       },
       "fit": {
         "shape": "stud",
@@ -227,8 +233,9 @@
         "stock": 1,
         "price": 590,
         "offShelf": false,
-        "checkedAt": "2026-11-12T04:30:00Z",
-        "ok": true
+        "checkedAt": "2026-12-18T09:47:03.955Z",
+        "ok": false,
+        "error": "讀不到庫存，頁面格式可能改了 (HTTP 200)"
       },
       "fit": {
         "shape": "stud",
