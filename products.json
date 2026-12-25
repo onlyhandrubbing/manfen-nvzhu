@@ -17,9 +17,8 @@
         "stock": 1,
         "price": 450,
         "offShelf": false,
-        "checkedAt": "2026-12-24T18:53:00.224Z",
-        "ok": false,
-        "error": "讀不到庫存，頁面格式可能改了 (HTTP 403)"
+        "checkedAt": "2026-12-25T01:25:03.926Z",
+        "ok": true
       },
       "images": [
         "p-bearshell-1.jpg"
@@ -52,9 +51,8 @@
         "stock": 1,
         "price": 450,
         "offShelf": false,
-        "checkedAt": "2026-12-24T18:53:00.856Z",
-        "ok": false,
-        "error": "讀不到庫存，頁面格式可能改了 (HTTP 403)"
+        "checkedAt": "2026-12-25T01:25:07.015Z",
+        "ok": true
       },
       "images": [
         "p-bearring-1.jpg"
@@ -87,9 +85,8 @@
         "stock": 1,
         "price": 390,
         "offShelf": false,
-        "checkedAt": "2026-12-24T18:53:01.433Z",
-        "ok": false,
-        "error": "讀不到庫存，頁面格式可能改了 (HTTP 403)"
+        "checkedAt": "2026-12-25T01:25:10.176Z",
+        "ok": true
       },
       "images": [
         "p-bunny-1.jpg"
@@ -125,9 +122,8 @@
         "stock": 1,
         "price": 390,
         "offShelf": false,
-        "checkedAt": "2026-12-24T18:53:02.008Z",
-        "ok": false,
-        "error": "讀不到庫存，頁面格式可能改了 (HTTP 403)"
+        "checkedAt": "2026-12-25T01:25:13.211Z",
+        "ok": true
       },
       "fit": {
         "shape": "pearl",
@@ -160,9 +156,8 @@
         "stock": 1,
         "price": 450,
         "offShelf": false,
-        "checkedAt": "2026-12-24T18:53:02.245Z",
-        "ok": false,
-        "error": "讀不到庫存，頁面格式可能改了 (HTTP 403)"
+        "checkedAt": "2026-12-25T01:25:15.669Z",
+        "ok": true
       },
       "fit": {
         "shape": "geo",
@@ -195,9 +190,8 @@
         "stock": 1,
         "price": 690,
         "offShelf": false,
-        "checkedAt": "2026-12-24T18:53:02.510Z",
-        "ok": false,
-        "error": "讀不到庫存，頁面格式可能改了 (HTTP 403)"
+        "checkedAt": "2026-12-25T01:25:18.694Z",
+        "ok": true
       },
       "fit": {
         "shape": "stud",
@@ -233,9 +227,8 @@
         "stock": 1,
         "price": 590,
         "offShelf": false,
-        "checkedAt": "2026-12-24T18:53:02.795Z",
-        "ok": false,
-        "error": "讀不到庫存，頁面格式可能改了 (HTTP 403)"
+        "checkedAt": "2026-12-25T01:25:21.059Z",
+        "ok": true
       },
       "fit": {
         "shape": "stud",
